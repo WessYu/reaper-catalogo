@@ -1,36 +1,64 @@
-# CATÁLOGO // WESS
+# REAPER Catalog
 
-Site estático interativo com o catálogo de ferramentas: busca ao vivo, filtro por área/relevância/custo/onde roda, ordenação, favoritas (localStorage), ferramenta aleatória e detalhe expansível por card.
+Catálogo interativo de ferramentas de segurança ofensiva, hardware e sistemas embarcados, organizado como índice de estudo e referência técnica.
 
-- `index.html` — arquivo único, sem build e sem dependência externa. Funciona no GitHub Pages e abrindo direto do disco (`file://`).
-- Atalhos: `/` foca a busca, `Esc` fecha o card aberto.
+**Site:** https://wessyu.github.io/reaper-catalogo/
 
-## Publicar no GitHub Pages (repo público)
+São **210 ferramentas** catalogadas em **10 áreas**, cada uma com finalidade, contexto de uso, relevância, custo, plataforma e orientações práticas de estudo.
 
-Nome sugerido do repo: `reaper-catalogo` (alternativa: `catalogo-ferramentas`).
+## Áreas
 
-1. Cria o repo público no GitHub: **New repository** → nome `reaper-catalogo` → **Public** → sem README/gitignore (já tem aqui).
-2. Na pasta do site, sobe os arquivos:
+| Área | Ferramentas |
+| --- | ---: |
+| Forense Digital | 50 |
+| Wi-Fi / BLE / RF (Sub-GHz) | 33 |
+| Hardware / ESP32 / Cardputer | 32 |
+| Recon / OSINT | 24 |
+| Web / Bug Bounty | 20 |
+| Rede / AD / Infraestrutura | 12 |
+| Privacidade / Defesa | 11 |
+| IA / Agentes | 10 |
+| Produtividade / Outros | 10 |
+| NFC / RFID / IR | 8 |
+| **Total** | **210** |
 
-```bash
-cd catalogo-site
-git init
-git add index.html README.md
-git commit -m "catalogo interativo"
-git branch -M main
-git remote add origin https://github.com/WessYu/reaper-catalogo.git
-git push -u origin main
+## Funcionalidades
+
+- Busca instantânea por nome e conteúdo
+- Filtros por área, relevância, custo e plataforma
+- Ordenação dos resultados
+- Favoritos salvos localmente no navegador
+- Seleção aleatória de ferramenta para estudo
+- Cards expansíveis com detalhes e referências
+- Atalhos de teclado: `/` foca a busca e `Esc` fecha o card aberto
+
+## Tecnologia
+
+Aplicação estática em um único arquivo HTML, sem etapa de build e sem dependências externas. Pode ser publicada no GitHub Pages ou aberta diretamente do disco.
+
+```text
+.
+├── index.html   # aplicação completa: dados, interface e lógica
+└── README.md    # este documento
 ```
 
-3. No repo: **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `main` / `(root)` → Save**.
-4. Em ~1 minuto o site fica em `https://wessyu.github.io/reaper-catalogo/`.
+## Uso local
 
-Atualizar depois: edita o `index.html`, `git add . && git commit -m "atualiza" && git push`. O Pages republica sozinho.
+Abra o `index.html` em qualquer navegador moderno, ou sirva a pasta com um servidor estático:
 
-## Privacidade — lê antes de decidir
+```bash
+python3 -m http.server 8000
+```
 
-- **Conta grátis:** GitHub Pages só publica a partir de repo **público**, e o site fica público pra qualquer pessoa com o link.
-- **Repo privado + Pages:** exige plano pago (Pro/Team). Mesmo assim o **site publicado continua público** — quem tem a URL acessa. Controle de acesso ao site do Pages (exigir login) só existe no GitHub Enterprise Cloud.
-- Ou seja: repo fechado **não** esconde o site. Se um dia quiser o catálogo só pra ti, as opções são manter local (abrir o `index.html` no PC/celular), ou hospedar atrás de autenticação (ex.: Cloudflare Access na frente de um host estático).
+Depois acesse `http://localhost:8000`.
 
-Este catálogo foi conferido antes da publicação: não contém email, telefone, CPF ou dado pessoal — só o conteúdo das ferramentas.
+## Escopo
+
+Este repositório é um índice de estudo. Ele não distribui as ferramentas catalogadas; cada card aponta para o projeto ou referência correspondente. Ferramentas de segurança devem ser utilizadas somente em ambientes próprios, laboratórios ou sistemas com autorização expressa e escopo definido.
+
+## Autor
+
+**Wesley Cruz (WessYu)** — pentester e desenvolvedor, com foco em segurança web, infraestrutura, mobile e hardware embarcado.
+
+- GitHub: https://github.com/WessYu
+- REAPER Cardputer: https://github.com/WessYu/REAPER-Cardputer
