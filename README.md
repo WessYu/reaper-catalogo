@@ -4,7 +4,7 @@ Catálogo interativo de ferramentas de segurança ofensiva, hardware e sistemas 
 
 **Site:** https://wessyu.github.io/reaper-catalogo/
 
-São **293 ferramentas** catalogadas em **10 áreas**, cada uma com finalidade, contexto de uso, relevância, custo, plataforma e orientações práticas de estudo.
+São **298 ferramentas** catalogadas em **10 áreas**, cada uma com finalidade, contexto de uso, relevância, custo, plataforma e orientações práticas de estudo.
 
 ## Áreas
 
@@ -14,13 +14,13 @@ São **293 ferramentas** catalogadas em **10 áreas**, cada uma com finalidade, 
 | Wi-Fi / BLE / RF (Sub-GHz) | 35 |
 | Hardware / ESP32 / Cardputer | 38 |
 | Recon / OSINT | 39 |
-| Web / Bug Bounty | 37 |
+| Web / Bug Bounty | 42 |
 | Rede / AD / Infraestrutura | 29 |
 | Privacidade / Defesa | 21 |
 | IA / Agentes | 10 |
 | Produtividade / Outros | 18 |
 | NFC / RFID / IR | 8 |
-| **Total** | **293** |
+| **Total** | **298** |
 
 ## Funcionalidades
 
